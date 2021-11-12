@@ -1,4 +1,4 @@
-Main plugin class:
+In plugin main class:
 ```java
 this.liteCommands = VelocityFactory.builder(proxy)
         .argument(Player.class, new PlayerArgumentHandler(proxy))
