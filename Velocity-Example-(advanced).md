@@ -1,6 +1,6 @@
 In plugin main class:
 ```java
-this.liteCommands = VelocityFactory.builder(proxy)
+this.liteCommands = LiteVelocityFactory.builder(proxy)
         .argument(Player.class, new PlayerArgumentHandler(proxy))
         .argument(RegisteredServer.class, new ServerArgumentHandler(proxy))
         .command(ExampleCommand.class)
