@@ -67,7 +67,7 @@ public class PlayerArgumentHandler implements SingleArgumentHandler<Player> {
     @Override
     public Player parse(String argument) {
         return Option.ofOptional(proxy.getPlayer(argument))
-                .orThrow(() -> new ValidationCommandException(ValidationInfo.CUSTOM, "&cPlayer is offline!"));
+                .orThrow(() -> new ValidationCommandException("&cPlayer is offline!"));
     }
 
     @Override
@@ -92,7 +92,7 @@ public class ServerArgumentHandler implements SingleArgumentHandler<RegisteredSe
     @Override
     public RegisteredServer parse(String argument) {
         return Option.ofOptional(proxy.getServer(argument))
-                .orThrow(() -> new ValidationCommandException(ValidationInfo.CUSTOM, "&cServer is not valid!"));
+                .orThrow(() -> new ValidationCommandException("&cServer is not valid!"));
     }
 
     @Override
