@@ -13,16 +13,16 @@ public class AdministrationChatCommand {
 
     @Execute
     @MinArgs(1)
-    public void execute(CommandSource source, String[] args, ProxyServer proxyServer) {
-        Joiner join = Joiner.on(" ").join(args);
+    public void execute(CommandSource source, ProxyServer proxyServer, @Joiner String join) {
+        Component text = Component.text(join);
 
-        proxyServer.getConsoleCommandSource().sendMessage(textComponent);
+        proxyServer.getConsoleCommandSource().sendMessage(text);
         proxyServer.getAllPlayers().forEach(player -> {
             if (!player.hasPermission("dev.rollczi.ac")) {
                 return;
             }
 
-            player.sendMessage(Component.text(join));
+            player.sendMessage(text);
         });
     }
 
