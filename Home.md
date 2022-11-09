@@ -6,7 +6,6 @@
 Helpful links:
 - [Support Discord](https://discord.gg/6cUhkj6uZJ)
 - [GitHub issues](https://github.com/Rollczi/LiteCommands/issues)
-- [Example](https://github.com/Rollczi/LiteCommands/tree/master/examples/bukkit)
 - [Documentation](https://docs.rollczi.dev/)
 
 Examples:  
